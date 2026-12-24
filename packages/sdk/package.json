@@ -52,7 +52,7 @@
     "@teable/ui-lib": "workspace:*",
     "@types/mousetrap": "1.6.15",
     "antlr4ts": "0.5.0-alpha.4",
-    "axios": "1.6.7",
+    "axios": "1.22.0",
     "class-transformer": "0.5.1",
     "classnames": "2.5.1",
     "date-fns": "3.3.1",
